@@ -1,0 +1,8 @@
+{
+  "name": "PDCA Master AI",
+  "description": "A comprehensive PDCA (Plan, Do, Check, Act) facilitator driven by Gemini AI. Manage continuous improvement cycles with automated consistency analysis, goal validation, risk identification, and real-time voice guidance.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
